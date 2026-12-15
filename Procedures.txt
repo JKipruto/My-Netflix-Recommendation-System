@@ -1,0 +1,4 @@
+->First I'll start by cleaning my data
+->Then conduct EDA
+->Data Preprocessing follows
+->model training
