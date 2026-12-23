@@ -2,3 +2,9 @@
 ->Then conduct EDA
 ->Data Preprocessing follows
 ->model training
+
+Findings: Columns         Null values
+        ->director        2634
+        ->cast             825
+        ->country          831
+        ->date_added        10
