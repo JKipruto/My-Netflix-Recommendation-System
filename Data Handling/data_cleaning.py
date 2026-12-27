@@ -17,7 +17,9 @@ if os.path.exists(file):
         print(movie_df.shape)
         print(movie_df.isnull().sum().sum())
         movie_df.to_csv("clean_movie_dataset.csv", index=False)
-        
+        year = movie_df.loc[movie_df["release_year"] < 2019]
+        print(year.shape)
+        print(movie_df["rating"].head())
     except Exception as e:
         print(e)
 

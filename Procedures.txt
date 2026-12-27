@@ -8,3 +8,10 @@ Findings: Columns         Null values
         ->cast             825
         ->country          831
         ->date_added        10
+
+->A lot of encoding needs to be done(onehot encoding,tfidf,standard scaler)
+        I'll have to split the directors to their number then one hot encode them
+        Date added and release yearconvert into datetime
+        ratings ->One Hot encoding
+        Duration ->One Hot encoding
+        
