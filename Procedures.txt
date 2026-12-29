@@ -18,3 +18,5 @@ Findings: Columns         Null values
         Date added and release year convert into datetime
         ratings ->One Hot encoding
         Duration ->One Hot encoding
+
+The centroids I'll check whether I will use which category(ies) the monie/show belongs to
