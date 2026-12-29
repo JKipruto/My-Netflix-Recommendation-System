@@ -13,7 +13,7 @@ Findings: Columns         Null values
         ->country          831
         ->date_added        10
 
-->A lot of encoding needs to be done(onehot encoding,tfidf,standard scaler)
+->A lot of encoding needs to be done(onehot encoding,labelencoder,multilabelbinarizer,tfidf,standard scaler)
         I'll have to split the directors to their number then one hot encode them
         Date added and release year convert into datetime
         ratings ->One Hot encoding
