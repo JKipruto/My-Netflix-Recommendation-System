@@ -1,3 +1,7 @@
+   DATA ANALYSIS AND INSIGHTS GENERATION FROM THE DATA
+   ----------------------------------------------------
+   ----------------------------------------------------
+
 ->First I'll start by cleaning my data
 ->Then conduct EDA
 ->Data Preprocessing follows
@@ -11,7 +15,6 @@ Findings: Columns         Null values
 
 ->A lot of encoding needs to be done(onehot encoding,tfidf,standard scaler)
         I'll have to split the directors to their number then one hot encode them
-        Date added and release yearconvert into datetime
+        Date added and release year convert into datetime
         ratings ->One Hot encoding
         Duration ->One Hot encoding
-        
