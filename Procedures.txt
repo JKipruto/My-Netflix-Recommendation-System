@@ -20,3 +20,16 @@ Findings: Columns         Null values
         Duration ->One Hot encoding
 
 The centroids I'll check whether I will use which category(ies) the monie/show belongs to
+
+Column	Technique	Reason
+Type	Binary mapping	Only two categories
+Title	Keep separately / drop from model	Identifier
+Director	Frequency encoding or one-hot	Categorical
+Cast	Multi-Label Binarization	Multiple actors per movie
+Country	Multi-Label Binarization	Multiple countries
+Date Added	Date extraction	Extract year, month, day
+Release Year	Numeric	Already numerical
+Rating	One-Hot Encoding	Categorical
+Duration	Numeric extraction	Extract minutes/seasons
+Listed In	Multi-Label Binarization	Multiple genres
+Description	TF-IDF	Unstructured text
